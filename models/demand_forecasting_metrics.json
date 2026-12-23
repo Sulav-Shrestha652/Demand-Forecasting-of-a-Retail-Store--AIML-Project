@@ -1,0 +1,7 @@
+{
+    "model": "Random Forest Model B",
+    "MAE": 13.0095,
+    "RMSE": 19.0764,
+    "R2": 0.9429,
+    "MAPE": 10.99
+}
